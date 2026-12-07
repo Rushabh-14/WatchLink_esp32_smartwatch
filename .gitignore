@@ -1,0 +1,18 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+*.apk
+*.aab
+
+# Arduino build output
+*.bin
+*.elf
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
