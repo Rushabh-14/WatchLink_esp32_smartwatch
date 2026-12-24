@@ -7,7 +7,10 @@
 
 A DIY smart watch built from an **ESP32 DevKit V1**, a **0.96" OLED** and a **single touch pad**, plus a companion **Android app** (Watch Link). The watch shows your phone's notifications and calls, lets you **answer or reject calls from your wrist**, counts steps with your phone's sensor, shows the weather, rings an alarm, and even has a game.
 
-[(https://github.com/Rushabh-14/WatchLink_esp32_smartwatch/tree/main/docs/images)]
+<p align="center">
+  <img src="docs/images/watch.jpeg" alt="Finished ESP32 Smart Watch" width="350" height="350"/>
+  <img src="docs/images/Second Screen Analog.jpeg" alt="Finished ESP32 Smart Watch" width="350" height="350"/>
+</p>
 
 ---
 
@@ -48,6 +51,13 @@ A DIY smart watch built from an **ESP32 DevKit V1**, a **0.96" OLED** and a **si
 - Alarm, water and move reminders, Do Not Disturb sync, Find my watch
 - Per-app switches to choose which notifications reach the watch
 - Setup checklist with green ticks
+
+<p align="center">
+  <img src="docs/images/Home Page.jpeg" alt="Finished ESP32 Smart Watch" width="200" height="450"/>
+  <img src="docs/images/Alarm and Notifications.jpeg" alt="Finished ESP32 Smart Watch" width="200" height="450"/>
+  <img src="docs/images/Watch Faces.jpeg" alt="Finished ESP32 Smart Watch" width="200" height="450"/>
+  <img src="docs/images/Steps Counting.jpeg" alt="Finished ESP32 Smart Watch" width="200" height="450"/>
+</p>
 
 ---
 
@@ -101,6 +111,10 @@ The ESP32 acts as a BLE server named `ESP32-Watch`. The phone app scans for it, 
 | Vibration motor driver | transistor base via 1k | GPIO33 |
 | Battery sense (optional) | divider midpoint | GPIO34 |
 | Extra buttons (optional) | UP / DOWN / OK to GND | GPIO25 / GPIO26 / GPIO27 |
+
+<p align="center">
+  <img src="docs/images/All Connections.jpeg" alt="Finished ESP32 Smart Watch" width="500" height="500"/>
+</p>
 
 **Vibration motor:** never connect the motor straight to a GPIO. Wire it like this: motor lead 1 to 3V3, motor lead 2 to the transistor collector, emitter to GND, GPIO33 to the base through 1 kOhm, and the 1N4148 diode across the motor (stripe towards 3V3).
 
