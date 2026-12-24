@@ -1,13 +1,13 @@
 # ESP32 Smart Watch
 
-[![Build Android APK](https://github.com/Rushabh-14/esp32-smartwatch/actions/workflows/build.yml/badge.svg)](https://github.com/Rushabh-14/esp32-smartwatch/actions/workflows/build.yml)
+[![Build Android APK](https://github.com/Rushabh-14/esp32-smartwatch/actions/workflows/build.yml/badge.svg)](https://github.com/Rushabh-14/WatchLink_esp32_smartwatch/actions/workflows/build.yml)
 ![Platform](https://img.shields.io/badge/firmware-ESP32%20(Arduino)-blue)
 ![Android](https://img.shields.io/badge/app-Android%209%2B-green)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 A DIY smart watch built from an **ESP32 DevKit V1**, a **0.96" OLED** and a **single touch pad**, plus a companion **Android app** (Watch Link). The watch shows your phone's notifications and calls, lets you **answer or reject calls from your wrist**, counts steps with your phone's sensor, shows the weather, rings an alarm, and even has a game.
 
-> Add a photo of your finished watch here: `![My watch](docs/images/watch.jpg)`
+[(https://github.com/Rushabh-14/WatchLink_esp32_smartwatch/tree/main/docs/images)]
 
 ---
 
